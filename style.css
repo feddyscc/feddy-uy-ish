@@ -1,0 +1,34 @@
+.text{
+    color: brown;
+}
+
+.title{
+    color: aqua;
+}
+
+.item img{
+    width: 70px;
+    border-radius: 4px;
+    margin-bottom: 6px;
+}
+
+.item{
+    background-color: lightcyan;
+    border: 4px solid; 
+    border-radius: 12px;
+    margin-bottom: 15px;
+    padding: 15px;
+}
+
+.body{
+    background-color: blueviolet;
+}
+
+ul li{
+    color: gold;
+    background-color: lightcyan;
+}
+
+body{
+    background-color:blueviolet;
+}
